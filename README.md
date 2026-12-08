@@ -29,6 +29,72 @@ Topics are explored through:
 - Build a deeper understanding of modern computing.
 - Maintain a collection of technical research and learning resources.
 
+# Landscape of Predicted Technologies
+
+An overview of 26 predicted technologies classified into six independent categories: Verticals, Applied AI, User Interfaces, Non-functional Characteristics, Applied Computing, and Energy.
+
+## 1. Verticals (10)
+
+| # | Technology |
+|---:|---|
+| 1 | Manufacturing |
+| 2 | Medicine |
+| 3 | Engineering Therapeutics |
+| 4 | AgroTech |
+| 5 | Future of Coding |
+| 6 | Space |
+| 7 | Autonomous Vehicles |
+| 8 | Edge |
+| 9 | Future of Work |
+| 10 | Personalized Learning |
+
+## 2. Applied AI (6)
+
+| # | Technology |
+|---:|---|
+| 11 | AI Personalities |
+| 12 | MultiModal AI |
+| 13 | Embodied, Physical AI |
+| 14 | Social AI |
+| 15 | AI-generated Content |
+| 16 | Policy for AI |
+
+## 3. User Interfaces (2)
+
+| # | Technology |
+|---:|---|
+| 17 | Virtual Worlds |
+| 18 | Wearable Devices |
+
+## 4. Non-functional Characteristics (2)
+
+| # | Technology |
+|---:|---|
+| 19 | Cybersecurity |
+| 20 | Trustworthy Data |
+
+## 5. Applied Computing (4)
+
+| # | Technology |
+|---:|---|
+| 21 | Quantum-safe Cryptography |
+| 22 | New Processors |
+| 23 | In-memory Computing |
+| 24 | Rack Scale Architectures |
+
+## 6. Energy (2)
+
+| # | Technology |
+|---:|---|
+| 25 | Future of Electrical Grid |
+| 26 | Data Center Energy Management |
+
+---
+
+**Source:** IEEE Computer Society — Landscape of Predicted Technologies.
+
+**Total: 26 technologies across 6 independent categories.**
+
 ## Disclaimer
 
 This repository is intended for educational and research purposes. Content is based on publicly available information and referenced sources. Research findings, technical claims, and ongoing developments should be evaluated against their original publications and official documentation.
